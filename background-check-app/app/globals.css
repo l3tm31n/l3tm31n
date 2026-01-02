@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@media print {
+  body {
+    @apply bg-white;
+  }
+  
+  button,
+  a[href="/dashboard"],
+  a[href="/new-check"] {
+    @apply hidden;
+  }
+}
